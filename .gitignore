@@ -1,0 +1,16 @@
+# Maven
+target/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Generated logs
+logs/*.log
+
+# Generated files
+effective-pom.xml
+
+# OS
+.DS_Store
+Thumbs.db
